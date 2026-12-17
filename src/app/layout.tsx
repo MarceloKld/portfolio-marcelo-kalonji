@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "Kinshasa",
     "Marcelo Kalonji",
   ],
-  metadataBase: new URL("https://marcelotech.vercel.app"), // ← ton domaine réel
+  metadataBase: new URL("https://marcelotech.vercel.app"), // ← ton domaine tokkos réel
   icons: {
   icon: [
     { url: "/icon.svg", type: "image/svg+xml" },
