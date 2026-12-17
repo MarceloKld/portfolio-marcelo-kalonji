@@ -310,7 +310,46 @@
       "WhatsApp"
     ]
     }
+  },
+  "riphat": {
+  "title": "Riphat Automobile — Ingénierie & Vision industrielle",
+  "tag": "Site Web Corporate / Automobile",
+  "status": "En ligne / Réalisé",
+  "shortDescription": "Site corporate premium pour Riphat Automobile : vision industrielle en RDC, pont stratégique Dubai–Afrique, projet de SUV robuste et transfert de compétences.",
+  "modal": {
+    "overview": "Riphat Automobile est la plateforme web du projet porté par Riphat Luebo Ngalamulume. Elle présente la vision d’une ingénierie automobile au service du développement industriel de la RDC, un pont entre Dubai et l’Afrique, ainsi que les services, l’histoire et les réalisations du fondateur.",
+    "stats": [
+      { "value": "RDC", "label": "Marché cible" },
+      { "value": "Dubai", "label": "Hub stratégique" },
+      { "value": "SUV", "label": "Projet phare" }
+    ],
+    "features": [
+      {
+        "title": "Vision & storytelling",
+        "description": "Mise en avant de la mission : ingénierie automobile adaptée aux réalités congolaises et transfert de compétences."
+      },
+      {
+        "title": "Parcours du fondateur",
+        "description": "Sections À propos, Mon histoire et Réalisations pour crédibiliser le projet auprès d’investisseurs et partenaires."
+      },
+      {
+        "title": "Services & projets",
+        "description": "Présentation claire des services, du projet de SUV robuste et de la feuille de route industrielle."
+      },
+      {
+        "title": "Multilingue & contact",
+        "description": "Site en français (et navigation internationale), galerie, FAQ et prise de contact directe (WhatsApp)."
+      }
+    ],
+    "techStack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "i18n"
+    ]
   }
+}
 }
   
 },

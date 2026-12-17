@@ -10,6 +10,7 @@ const GALLERY_COUNT = {
   leoon: 5,
   bkj: 10,
   lys: 4,
+  riphat: 3,
 };
 
 /**
@@ -63,5 +64,11 @@ export const PROJECTS_META: ProjectMeta[] = [
   cover: "/images/projects/projet-8.webp",
   gallery: generateGallery("lys", GALLERY_COUNT.lys),
   links: [{ labelKey: "viewDemo", url: "https://lysbeautytouch.vercel.app/" }],
+},
+{
+  id: "riphat",
+  cover: "/images/projects/projet-9.webp",
+  gallery: generateGallery("riphat", GALLERY_COUNT.riphat),
+  links: [{ labelKey: "viewDemo", url: "https://riphat-automobile.com/fr" }],
 },
 ];

@@ -310,7 +310,46 @@
       "WhatsApp"
     ]
     }
+  },
+  "riphat": {
+  "title": "Riphat Automobile — Engineering & Industrial Vision",
+  "tag": "Corporate Website / Automotive",
+  "status": "Live / Completed",
+  "shortDescription": "Premium corporate site for Riphat Automobile: industrial vision in the DRC, Dubai–Africa strategic bridge, robust SUV project and skills transfer.",
+  "modal": {
+    "overview": "Riphat Automobile is the web platform for the project led by Riphat Luebo Ngalamulume. It presents a vision of automotive engineering serving industrial development in the DRC, a bridge between Dubai and Africa, plus the founder’s story, services and achievements.",
+    "stats": [
+      { "value": "DRC", "label": "Target market" },
+      { "value": "Dubai", "label": "Strategic hub" },
+      { "value": "SUV", "label": "Flagship project" }
+    ],
+    "features": [
+      {
+        "title": "Vision & storytelling",
+        "description": "Highlights the mission: automotive engineering adapted to Congolese realities and skills transfer."
+      },
+      {
+        "title": "Founder journey",
+        "description": "About, My story and Achievements sections to build credibility with investors and partners."
+      },
+      {
+        "title": "Services & projects",
+        "description": "Clear presentation of services, the robust SUV project and the industrial roadmap."
+      },
+      {
+        "title": "Multilingual & contact",
+        "description": "French site with international navigation, gallery, FAQ and direct contact (WhatsApp)."
+      }
+    ],
+    "techStack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "i18n"
+    ]
   }
+}
 }
 },
   "skills": {
