@@ -28,9 +28,12 @@ export const metadata: Metadata = {
   ],
   metadataBase: new URL("https://marcelotech.vercel.app"), // ← ton domaine réel
   icons: {
-    icon: "/icon.svg",
-    apple: "/apple-touch-icon.png",
-  },
+  icon: [
+    { url: "/icon.svg", type: "image/svg+xml" },
+    { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+  ],
+  apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+},
   openGraph: {
     title: "Marcelo K. — Concepteur & Développeur Web",
     description:
