@@ -15,13 +15,45 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Marcelo Tech",
-  description: "Je conçois, développe et déploie des solutions numériques performantes, fiables et évolutives.",
-  keywords: ["développeur web", "Laravel", "Next.js", "React", "Kinshasa"],
-  // AJOUT : déclaration explicite des icônes
+  title: "Marcelo K. — Concepteur & Développeur Web",
+  description:
+    "Je conçois, développe et déploie des solutions numériques performantes : sites, applications, API et bases de données. Kinshasa · Remote.",
+  keywords: [
+    "développeur web",
+    "Laravel",
+    "Next.js",
+    "React",
+    "Kinshasa",
+    "Marcelo Kalonji",
+  ],
+  metadataBase: new URL("https://marcelotech.vercel.app"), // ← ton domaine réel
   icons: {
-    icon: "/icon.svg",              // onglet navigateur classique
-    apple: "/apple-touch-icon.png",    // icône iOS (ajout écran d'accueil)
+    icon: "/icon.svg",
+    apple: "/apple-touch-icon.png",
+  },
+  openGraph: {
+    title: "Marcelo K. — Concepteur & Développeur Web",
+    description:
+      "Portfolio de Marcelo Kalonji Kashala. Sites web, applications sur mesure et solutions digitales pour entreprises.",
+    url: "https://marcelotech.vercel.app",
+    siteName: "Marcelo K.",
+    locale: "fr_FR",
+    type: "website",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Marcelo K. — Portfolio développeur web",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Marcelo K. — Concepteur & Développeur Web",
+    description:
+      "Sites web, applications et solutions digitales. Portfolio de Marcelo Kalonji Kashala.",
+    images: ["/og-image.jpg"],
   },
 };
 
